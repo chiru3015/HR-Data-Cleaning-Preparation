@@ -1,0 +1,1 @@
+Capture genuine AutoCAD screenshots of baseline model, changed bore, changed stroke, changed rod diameter, and Parameters/Constraints manager if native constraints are added.

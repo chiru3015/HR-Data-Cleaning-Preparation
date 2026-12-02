@@ -1,0 +1,9 @@
+Item,Component,Qty,Parameter basis,Remarks
+01,Cylinder barrel,1,Bore + wall thickness,Concept envelope
+02,Piston,1,Bore and piston thickness,Clearance not engineered
+03,Piston rod,1,Rod diameter and stroke,Concept geometry
+04,Front end cap,1,Cap thickness,Interface to verify
+05,Rear end cap,1,Cap thickness,Interface to verify
+06,Rod gland,1,Rod diameter,Seal/gland details not modeled
+07,Hydraulic ports,2,Port diameter,Port positions to be finalized
+08,Seal set,1,Bore/rod sizes,Vendor selection required

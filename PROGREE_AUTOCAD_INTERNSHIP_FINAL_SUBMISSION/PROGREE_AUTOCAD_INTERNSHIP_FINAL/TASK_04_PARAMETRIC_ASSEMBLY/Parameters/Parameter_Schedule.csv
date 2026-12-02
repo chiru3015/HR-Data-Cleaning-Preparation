@@ -1,0 +1,10 @@
+Parameter,Baseline value,Formula / dependency,Purpose
+Bore,80,Input,Cylinder internal diameter
+Rod_Diameter,40,Input; must be less than bore,Piston rod diameter
+Stroke_Length,250,Input,Required travel
+Wall_Thickness,8,Input,Barrel wall thickness assumption
+Barrel_Outside_Dia,96,Bore + 2 × wall,Derived barrel OD
+Piston_Thickness,20,Input,Piston axial thickness
+Cap_Thickness,25,Input,End cap thickness
+Barrel_Envelope_Length,420,Stroke + 2×cap + piston + 100 allowance,Conceptual envelope
+Port_Diameter,12,Input,Hydraulic port diameter

@@ -1,0 +1,7 @@
+Item,Component,Nominal size / type,Qty,Material assumption,Remarks
+01,Main header pipe,DN150,4,CS assumed,Four straight segments
+02,Branch pipe,DN100,6,CS assumed,"Three branches, two segments each"
+03,Isolation valve,DN100,3,CS assumed,Concept valve symbols
+04,Equipment connection,DN150,2,Flanged concept,Pump and filter interface
+05,Pipe support,Saddle support,4,Steel assumed,Concept supports
+06,Equipment,Pump / filter,2,Vendor TBD,Envelope placeholders

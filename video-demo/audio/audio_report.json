@@ -1,0 +1,12 @@
+{
+  "duration": 202.8,
+  "file_size_mb": 11.4,
+  "video_codec": "h264",
+  "resolution": "1920x1080",
+  "fps": "30/1",
+  "audio_codec": "aac",
+  "audio_sample_rate": "48000",
+  "audio_channels": 2,
+  "mean_volume_narration_db": -24.1,
+  "mean_volume_music_only_db": -46.3
+}

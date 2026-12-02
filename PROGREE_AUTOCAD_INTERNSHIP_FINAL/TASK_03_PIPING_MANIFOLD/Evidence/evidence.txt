@@ -1,0 +1,1 @@
+Capture genuine AutoCAD screenshots: isometric view, plan view, layer manager, selected valve/fitting detail, BOM table inside drawing, and reopened DXF.

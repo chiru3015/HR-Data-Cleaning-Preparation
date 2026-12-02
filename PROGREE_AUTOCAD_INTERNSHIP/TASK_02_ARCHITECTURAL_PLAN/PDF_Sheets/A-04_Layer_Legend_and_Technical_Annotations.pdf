@@ -1,0 +1,23 @@
+=====================================================================
+LAYER LEGEND & TECHNICAL ANNOTATIONS – A-04
+=====================================================================
+
+Layer Name               Description                              Colour      LineWeight  Linetype
+A-WALL-EXT               External walls                            #264DE0D0    0.5 pt      Solid
+A-WALL-INT               Internal walls                            #264DE0D0    0.5 pt      Solid
+A-DOOR                   Doors                                     #4DE0D0      0.7 pt      Dash
+A-WINDOW                 Windows                                  #00D9C0      0.6 pt      Dash
+A-FURNITURE              Furniture                                #9BAFC7      0.4 pt      Dashed
+A-KITCHEN                Kitchen area                             #131F32      0.5 pt      Solid
+A-SANITARY               Sanitary fixtures                        #66030610    0.4 pt      Dashed
+A-DIM                    Dimensions                               #FFFFFFFF    0.3 pt      None
+A-TEXT                   Text labels                              #FFFFFF      0.3 pt      None
+A-HATCH                  Hatching                                 #4DE0D0      0.25 pt     Cross
+A-SITE                   Site plan reference                      #101C2D      0.3 pt      None
+A-LANDSCAPE              Landscaping                              #131F32      0.3 pt      None
+A-TITLE                  Title block                               #080F1D      0.5 pt      None
+A-REFERENCE              Reference notes                           #9BAFC7      0.3 pt      None
+
+=====================================================================
+END OF PAGE A-04
+=====================================================================

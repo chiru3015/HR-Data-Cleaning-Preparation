@@ -1,0 +1,12 @@
+Room,Dimensions_W_mm,Dimensions_H_mm,Area_mm2,Furniture
+Living Room,2400,1800,432000,Chair,TV,Tables
+Dining Room,2000,1600,320000,Table,Chairs
+Kitchen,2500,1400,350000,Counter,Sink,Hob,Refrigerator,Storage
+Common Bathroom,800,900,720000,Toilet,Bathtub
+Attached Bathroom,600,700,420000,Shower,Vanity
+Master Bedroom,2200,1900,418000,Bed,Desk
+Second Bedroom,2100,1850,386250,Bed,Desk
+
+Total Area (all rooms): 2,872,750 mm²
+
+Notes: Areas calculated as width × depth. Shared corridors excluded.

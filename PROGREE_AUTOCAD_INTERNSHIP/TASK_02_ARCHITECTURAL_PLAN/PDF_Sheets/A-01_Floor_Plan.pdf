@@ -1,0 +1,61 @@
+=====================================================================
+PROPERTY / DRAWING HEADER
+=====================================================================
+
+DRAWING NO.:      A-01
+PROJECT:          Premium Indian Residential 2BHK
+SUBNET:          Architectural Floor Plan
+SHEET:            Landscape (A3)
+SCALE:            1:50 (mm : cm)
+DATE:             2026-11-28
+UNITS:            Millimetres (mm)
+
+TITLE BLOCK
+-----------
+Title:  PREMIUM INDIAN RESIDENTIAL 2BHK FLOOR PLAN
+Project: Premium Indian Residential 2BHK
+Orientation: East-facing road frontage
+North Arrow:   [NORTH ARROW INDICATES NORTH]
+Plot Size:     15000 × 18000 mm
+Building Footprint: 12000 × 11000 mm
+Setback (West): 400 mm
+Setback (East): 0 mm (road frontage)
+Building Width (X): 12000 mm
+Building Depth (Y): 11000 mm
+
+LAYOUT SUMMARY
+--------------
+- Main entrance on East side (road frontage).
+- Two bedrooms (Master & Second).
+- Living room connected to dining.
+- Open kitchen with breakfast counter/island.
+- One common bathroom + one attached bathroom.
+- Laundry/utility zone dedicated.
+- Wall thickness: 10 mm.
+- Internal wall spacing: 600 mm.
+- Door swing clearance: 1000 mm.
+- Window openings: 800 mm × 600 mm.
+
+LEGEND (to be placed on sheet):
+  A-WALL-EXT  External walls
+  A-WALL-INT  Interior walls
+  A-DOOR      Doors
+  A-WINDOW    Windows
+  A-FURNITURE Furniture
+  A-KITCHEN   Kitchen area
+  A-SANITARY  Sanitary fixtures
+  A-DIM       Dimensions
+  A-TEXT      Text labels
+  A-HATCH     Hatching
+  A-SITE      Site plan reference
+  A-LANDSCAPE Landscaping
+
+NOTES:
+  - All dimensions in mm.
+  - Line weight: Walls 0.5 pt, Doors 0.7 pt, Windows 0.6 pt.
+  - Hatch pattern: # # # (light cross-hatch on exterior walls).
+  - Title block complete on right side.
+
+=====================================================================
+END OF PAGE A-01
+=====================================================================

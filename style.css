@@ -1,0 +1,328 @@
+/* ========================================
+   Weather Dashboard — Style Sheet
+   ======================================== */
+
+/* CSS variables for colours, spacing and typography */
+:root {
+  /* Calm colour palette */
+  --bg-colour: #f4f7f9;
+  --card-bg: #ffffff;
+  --text-main: #2d3436;
+  --text-muted: #636e72;
+  --accent: #0984e3;
+  --accent-hover: #076cc0;
+  --border-colour: #dfe6e9;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+
+  /* Typography */
+  --font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    sans-serif;
+  --line-height: 1.5;
+
+  /* Layout */
+  --max-width: 1000px;
+  --border-radius: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  background: var(--bg-colour);
+  color: var(--text-main);
+  line-height: var(--line-height);
+  font-size: 1rem;
+}
+
+/* Header */
+.site-header {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border-colour);
+  padding: var(--space-sm) var(--space-md);
+  text-align: center;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.75rem;
+  color: var(--text-main);
+}
+
+/* Main container */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-md);
+}
+
+/* Generic section headings */
+h2 {
+  font-size: 1.25rem;
+  margin: 0 0 var(--space-sm) 0;
+  color: var(--text-main);
+}
+
+/* ----------------------------------------
+   Search section
+   ---------------------------------------- */
+.search-section {
+  margin-bottom: var(--space-lg);
+}
+
+.search-form {
+  display: flex;
+  gap: var(--space-sm);
+  max-width: 420px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.search-form label {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.search-form input[type="text"] {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid var(--border-colour);
+  border-radius: var(--border-radius);
+  background: var(--card-bg);
+  color: var(--text-main);
+}
+
+.search-form input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(9, 132, 227, 0.15);
+}
+
+.search-btn {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-family: inherit;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background: var(--accent-hover);
+}
+
+.search-btn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ----------------------------------------
+   Current weather card
+   ---------------------------------------- */
+.current-section {
+  margin-bottom: var(--space-lg);
+}
+
+.current-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-colour);
+  border-radius: var(--border-radius);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.current-city {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0 0 var(--space-xs) 0;
+  letter-spacing: -0.5px;
+}
+
+.current-main {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+
+.current-temp {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.current-icon {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.current-conditions {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin: 0 0 var(--space-md) 0;
+}
+
+.current-details {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.detail-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+/* ----------------------------------------
+   Forecast row (7 cards)
+   ---------------------------------------- */
+.forecast-section {
+  margin-bottom: var(--space-lg);
+}
+
+.forecast-row {
+  display: flex;
+  gap: var(--space-sm);
+  overflow-x: auto;
+  padding-bottom: var(--space-xs);
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-colour) var(--bg-colour);
+}
+
+/* Webkit scrollbar styling */
+.forecast-row::-webkit-scrollbar {
+  height: 8px;
+}
+.forecast-row::-webkit-scrollbar-track {
+  background: var(--bg-colour);
+}
+.forecast-row::-webkit-scrollbar-thumb {
+  background: var(--border-colour);
+  border-radius: 4px;
+}
+
+.forecast-card {
+  flex: 0 0 auto;
+  width: 110px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-colour);
+  border-radius: var(--border-radius);
+  padding: var(--space-sm);
+  box-shadow: var(--shadow);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.forecast-day {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.forecast-icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.forecast-temps {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-xs);
+  margin-top: auto;
+}
+
+.forecast-high {
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.forecast-low {
+  color: var(--text-muted);
+}
+
+/* ----------------------------------------
+   Footer
+   ---------------------------------------- */
+.site-footer {
+  padding: var(--space-sm);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-colour);
+  background: var(--card-bg);
+}
+
+/* ----------------------------------------
+   Responsive tweaks
+   ---------------------------------------- */
+@media (max-width: 600px) {
+  .container {
+    padding: var(--space-sm);
+  }
+
+  .search-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-form label {
+    text-align: left;
+    margin-bottom: 0.25rem;
+  }
+
+  .search-btn {
+    width: 100%;
+  }
+
+  .current-temp {
+    font-size: 3rem;
+  }
+
+  .current-icon {
+    font-size: 2.5rem;
+  }
+
+  .forecast-card {
+    width: 100px;
+  }
+}

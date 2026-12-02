@@ -1,0 +1,93 @@
+[
+  {
+    "id": "01-introduction",
+    "start": 2.2,
+    "text": "Welcome to PolicyPro, a demonstration system for managing insurance policies across their full lifecycle.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\01-introduction.mp3",
+    "duration": 8.04
+  },
+  {
+    "id": "02-dashboard",
+    "start": 10.5,
+    "text": "The dashboard shows the portfolio. Every figure comes from stored records: policies in force, expiring soon, and premiums collected.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\02-dashboard.mp3",
+    "duration": 10.824
+  },
+  {
+    "id": "03-policy-management",
+    "start": 22.0,
+    "text": "The policy register lists every record in one place. Search by policy number or holder name, filter by type or status, and sort the results to find what you need. Clear the filters at any time.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\03-policy-management.mp3",
+    "duration": 15.552
+  },
+  {
+    "id": "04-policy-creation",
+    "start": 43.0,
+    "text": "Creating a policy is a guided process. Enter the insurance type, holder details, cover amount, premium and policy dates. The form validates each entry before the record is saved, and a policy number is assigned automatically.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\04-policy-creation.mp3",
+    "duration": 17.592
+  },
+  {
+    "id": "05-policy-details",
+    "start": 62.5,
+    "text": "The detail page brings everything together: policy information, the policyholder, cover, add-ons, premium history and activity.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\05-policy-details.mp3",
+    "duration": 10.008
+  },
+  {
+    "id": "06-endorsements",
+    "start": 73.0,
+    "text": "Endorsements record changes after issue. An approved add-on updates both the cover list and the policy premium.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\06-endorsements.mp3",
+    "duration": 8.712
+  },
+  {
+    "id": "07-renewals-reminders",
+    "start": 83.0,
+    "text": "The renewals worklist highlights policies approaching expiry. A reminder can be simulated and recorded in the activity history; no email is actually sent. Renewing extends the policy dates and updates the premium. Completed renewals stay in the report.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\07-renewals-reminders.mp3",
+    "duration": 19.752
+  },
+  {
+    "id": "08-cancellations",
+    "start": 107.0,
+    "text": "Cancellation captures a reason, an effective date and notes, then updates the policy status.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\08-cancellations.mp3",
+    "duration": 7.152
+  },
+  {
+    "id": "09-premiums",
+    "start": 115.0,
+    "text": "Premium tracking shows billing status for every policy. Payments are simulated, but they update the ledger and the dashboard total. Each entry records the date, method and amount.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\09-premiums.mp3",
+    "duration": 13.896
+  },
+  {
+    "id": "10-reports",
+    "start": 132.0,
+    "text": "Three reports are available: the policy register, a renewal report and a premium report. Each is generated from current records. Any report can be exported as CSV or printed, ready for a spreadsheet or PDF.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\10-reports.mp3",
+    "duration": 17.184
+  },
+  {
+    "id": "11-dark-mode",
+    "start": 153.0,
+    "text": "A dark theme is available in Appearance, and the preference is saved for your next visit.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\11-dark-mode.mp3",
+    "duration": 6.264
+  },
+  {
+    "id": "12-mobile",
+    "start": 164.0,
+    "text": "PolicyPro is built for smaller screens too. The compact header and stacked cards keep the dashboard readable, while the drawer opens the full menu. Tables become labelled cards, forms use full-width controls, and dialogs work well on touch devices.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\12-mobile.mp3",
+    "duration": 18.84
+  },
+  {
+    "id": "13-conclusion",
+    "start": 190.0,
+    "text": "That completes the walkthrough. PolicyPro covers the full policy lifecycle in one consistent interface, with all data stored locally in the browser.",
+    "file": "C:\\Users\\uppal\\OneDrive\\Documents\\Default Project\\video-demo\\audio\\sections\\13-conclusion.mp3",
+    "duration": 11.304
+  }
+]

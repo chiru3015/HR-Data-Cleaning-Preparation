@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Weather Dashboard</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- Search form -->
+    <section class="search-section">
+      <form class="search-form" aria-label="Search for a city's weather">
+        <label for="city-input">City</label>
+        <input type="text" id="city-input" name="city" placeholder="e.g. London" required />
+        <button type="submit" class="search-btn">Search</button>
+      </form>
+    </section>
+
+    <!-- Current weather card -->
+    <section class="current-section" aria-labelledby="current-heading">
+      <h2 id="current-heading">Current Weather</h2>
+      <article class="current-card">
+        <div class="current-city" id="current-city">San Francisco</div>
+        <div class="current-main">
+          <span class="current-temp" id="current-temp">18&deg;C</span>
+          <span class="current-icon" id="current-icon">☁️</span>
+        </div>
+        <div class="current-conditions" id="current-conditions">Partly cloudy</div>
+        <div class="current-details">
+          <div class="detail">
+            <span class="detail-label">Wind</span>
+            <span class="detail-value" id="current-wind">12 km/h</span>
+          </div>
+          <div class="detail">
+            <span class="detail-label">Humidity</span>
+            <span class="detail-value" id="current-humidity">64%</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 7-day forecast row -->
+    <section class="forecast-section" aria-labelledby="forecast-heading">
+      <h2 id="forecast-heading">7-Day Forecast</h2>
+      <div class="forecast-row" id="forecast-row">
+        <article class="forecast-card">
+          <h3 class="forecast-day">Mon</h3>
+          <span class="forecast-icon">☀️</span>
+          <div class="forecast-temps">
+            <span class="forecast-high" id="forecast-high-0">22&deg;</span>
+            <span class="forecast-low" id="forecast-low-0">14&deg;</span>
+          </div>
+        </article>
+        <article class="forecast-card">
+          <h3 class="forecast-day">Tue</h3>
+          <span class="forecast-icon">🌤️</span>
+          <div class="forecast-temps">
+            <span class="forecast-high" id="forecast-high-1">20&deg;</span>
+            <span class="forecast-low" id="forecast-low-1">13&deg;</span>
+          </div>
+        </article>
+        <article class="forecast-card">
+          <h3 class="forecast-day">Wed</h3>
+          <span class="forecast-icon">🌧️</span>
+          <div class="forecast-temps">
+            <span class="forecast-high" id="forecast-high-2">16&deg;</span>
+            <span class="forecast-low" id="forecast-low-2">11&deg;</span>
+          </div>
+        </article>
+        <article class="forecast-card">
+          <h3 class="forecast-day">Thu</h3>
+          <span class="forecast-icon">☁️</span>
+          <div class="forecast-temps">
+            <span class="forecast-high" id="forecast-high-3">18&deg;</span>
+            <span class="forecast-low" id="forecast-low-3">12&deg;</span>
+          </div>
+        </article>
+        <article class="forecast-card">
+          <h3 class="forecast-day">Fri</h3>
+          <span class="forecast-icon">🌦️</span>
+          <div class="forecast-temps">
+            <span class="forecast-high" id="forecast-high-4">19&deg;</span>
+            <span class="forecast-low" id="forecast-low-4">13&deg;</span>
+          </div>
+        </article>
+        <article class="forecast-card">
+          <h3 class="forecast-day">Sat</h3>
+          <span class="forecast-icon">☀️</span>
+          <div class="forecast-temps">
+            <span class="forecast-high" id="forecast-high-5">21&deg;</span>
+            <span class="forecast-low" id="forecast-low-5">15&deg;</span>
+          </div>
+        </article>
+        <article class="forecast-card">
+          <h3 class="forecast-day">Sun</h3>
+          <span class="forecast-icon">🌤️</span>
+          <div class="forecast-temps">
+            <span class="forecast-high" id="forecast-high-6">20&deg;</span>
+            <span class="forecast-low" id="forecast-low-6">14&deg;</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Weather Dashboard &mdash; sample layout with static data</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

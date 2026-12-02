@@ -1,0 +1,44 @@
+PARAMETERS – Hydraulic Cylinder Assembly
+---------------------------------------
+
+Param Name                Description                     Formula / Meaning
+Cylinder_Bore             Barrel inside diameter          = Cylinder_Bore (input)
+Rod_Diameter              Rod outer diameter              = Cylinder_Bore + 2*Wall_Thickness
+Stroke_Length             Total travel distance           = Barrel_Length - Piston_Thickness - End_Cap_Thickness
+Barrel_Length             Length from front cap to rear    = Barrel_Length (input)
+Wall_Thickness            Barrel wall thickness           = 10 mm
+Piston_Thickness          Piston body thickness           = 5 mm
+End_Cap_Thickness         End cap material thickness      = 15 mm (front), 20 mm (rear)
+Port_Diameter             Port inlet pipe diameter        = 80 mm
+Mounting_Width            Mounting feature width          = 300 mm
+
+GEOMETRIC RELATIONS
+------------------
+• Barrel outside diameter = Cylinder_Bore + 2*Wall_Thickness
+• Piston diameter maintains bore clearance
+• Rod length changes according to stroke length and assembly allowances
+• Concentricity: all circular features centered on common axis
+• Parallelism: rod axis parallel to barrel axis
+• Coincidence: top/bottom flanges align when controlling dimensions change
+• Horizontal alignment: X-axis coordinates match across components
+• Vertical alignment: Y-axis coordinates match across components
+
+PARAMETER CHANGE TESTS
+---------------------
+Test 1 – Change Cylinder_Bore:
+   Original: 40 mm → New: 35 mm
+   Effect: Barrel ID decreases by 5 mm; O/D ratio improves; flow rate rises proportionally.
+   Limitation: manual check of seal fit after bore reduction.
+
+Test 2 – Change Stroke_Length:
+   Original: 500 mm → New: 520 mm
+   Effect: Barrel extends 20 mm beyond original; piston travels further; ensure support mounting accommodates extra length.
+   Limitation: may require additional wall reinforcement near rear end.
+
+Test 3 – Change Rod Diameter:
+   Original: 30 mm → New: 32 mm
+   Effect: rod larger; must verify concentricity and clearances; adjust mounting width accordingly.
+   Limitation: increased friction; may affect hydraulic pressure transmission.
+
+All supported parameters maintain native AutoCAD parametric constraints where available;
+where not, adjustments were made manually and documented in the Test Report.

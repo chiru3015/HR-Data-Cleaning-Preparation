@@ -1,0 +1,25 @@
+=====================================================================
+PLAN VIEW – PIPING MANIFOLD
+=====================================================================
+
+Top Down Plan View (mm):
+  X (width)  Y (depth)
+  ────────────────────────
+  0          0            0
+  500       500            500
+  ...
+  12000     11000         (building footprint)
+
+Key Points:
+  • Main header runs horizontally along Y=5500 mm.
+  • Branches diverge from header at Z=0.
+  • Tees connect branches to common manifold.
+  • Reductions located near x=6500 mm, y=5500 mm.
+  • Valves positioned at x=7500 mm, y=5500 mm.
+  • Equipment ports at x=9500 mm, y=5500 mm.
+
+Flow Direction Arrows: Left → Right (from inlet to distribution).
+
+=====================================================================
+END OF PAGE Plan View
+=====================================================================

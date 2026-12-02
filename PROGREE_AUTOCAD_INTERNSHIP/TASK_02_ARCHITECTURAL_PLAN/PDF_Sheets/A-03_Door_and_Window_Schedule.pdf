@@ -1,0 +1,15 @@
+=====================================================================
+DOOR & WINDOW SCHEDULE – A-03
+=====================================================================
+
+Door/Window ID,Location,Size_W_mm,Size_H_mm,Opening_Type,Material,Dimensions_mm,Status
+Main Entrance,East,1200,900,Doors,Steel,1200x900,Yes
+Living Room Door,West,900,900,Doors,Wood,900x900,Yes
+Dining Door,South,1000,800,Doors,Stainless,1000x800,Yes
+Kitchen Door,West,900,600,Doors,Stainless,900x600,Yes
+Bathroom Door,Common,800,600,Doors,Stainless,800x600,Yes
+Attached Bathroom Door,West,600,600,Doors,Stainless,600x600,Yes
+
+=====================================================================
+END OF PAGE A-03
+=====================================================================

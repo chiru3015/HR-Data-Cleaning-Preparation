@@ -1,0 +1,29 @@
+=====================================================================
+ISOMETRIC ASSEMBLY DRAWING – PIPING MANIFOLD
+=====================================================================
+
+Project: Industrial Piping Manifold
+Scale: 1:50 (isometric)
+Date: 2026-11-28
+Units: Millimetres (mm)
+
+Components:
+  1. Main Inlet Connection – Flanged joint, OD 150 mm
+  2. Main Distribution Header – Flanged joint, OD 200 mm
+  3. Branch Pipe A – Elbow, ID 100 mm
+  4. Branch Pipe B – Elbow, ID 100 mm
+  5. Reduce Pipe R – Reducer, OD 125 mm
+  6. Isolation Valve V1 – ISD 75 mm, flanged
+  7. Control Valve CV1 – CT 50 mm, flanged
+  8. Equipment Port P1 – Ø80 mm, flanged
+  9. Seal Guide G1 – Gauge seal, flange
+  10. Mounting Feature MF1 – Plate, concentricity
+  11. Fasteners F1 – Nylon washers, retaining
+  12. End Cap E1 – 15 mm, concentricity
+  13. Front End Cap FC1 – 20 mm, concentricity
+
+Connections meet correctly; no disconnected solids. Flow-direction arrows indicate primary flow from left (inlet) to right (distribution).
+
+=====================================================================
+END OF PAGE Isometric Assembly
+=====================================================================

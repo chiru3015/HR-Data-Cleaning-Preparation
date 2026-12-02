@@ -1,0 +1,13 @@
+Item No.,Description,Nominal Size,Material,Quantity,Connection Type,Remarks
+1,Cylinder Barrel,Piping OD = Cylinder_Bore + 2*Wall_Thickness,Stainless Steel,1,Flanged Joint
+2,Front End Cap,End Cap Thickness 20 mm,Stainless Steel,1,Concentricity
+3,Rear End Cap,End Cap Thickness 15 mm,Stainless Steel,1,Concentricity
+4,Piston,Rod Diameter, Stainless Steel,1,Concentricity
+5,Piston Rod,Rod Length = Stroke_Length + Piston_Thickness + Allowance, Stainless Steel,1,Parallelism
+6,Gland/Rod Gland,Mounting Width, Steel,2,Concentricity
+7,Seals & Guide Elements,Plastic,1,Alignment
+8,Ports,Ø Port_Diameter, Stainless Steel,2,Flanged Joint
+9,Fasteners,Retaining Features,Nylon Washer,4,Concentricity
+10,Isolation Valves,Valve ISD 75 mm, Stainless Steel,1,Flanged Joint
+11,Control Valves,CT 50 mm, Stainless Steel,1,Flanged Joint
+12,Equipment Connections,Various fittings, Stainless Steel,N/A,Interface

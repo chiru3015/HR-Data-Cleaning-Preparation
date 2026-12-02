@@ -1,0 +1,18 @@
+Layer,Purpose,Suggested colour
+A-WALL-EXT,External walls,White
+A-WALL-INT,Internal partitions,Grey
+A-DOOR,Door leaves and swings,Red
+A-WINDOW,Window/glazing,Cyan
+A-FURNITURE,Furniture blocks,Green
+A-SANITARY,Bathroom fixtures,Blue
+A-KITCHEN,Kitchen equipment,Orange
+A-DIM,Dimensions,Yellow
+A-TEXT,Room labels and notes,White
+A-HATCH,Material hatch,Grey
+A-SITE,Site boundary and road indication,White
+A-LANDSCAPE,Landscaping,Grey
+A-TITLE,Title block,White
+A-REFERENCE,Reference notes and centre lines,Grey
+A-DIM-NATIVE,Native AutoCAD dimension entities,Yellow
+A-NOTES,Additional design notes,White
+A-ROAD,Road and access indication,Blue

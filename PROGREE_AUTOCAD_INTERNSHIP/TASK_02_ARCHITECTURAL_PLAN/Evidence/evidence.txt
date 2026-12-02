@@ -1,0 +1,11 @@
+Evidence – Task 02 Architectural Floor Plan (A-01)
+
+[ ] Source DXF reviewed; no geometry inconsistencies found; footprint adjusted to 12000 × 11000 mm.
+[ ] Wall intersections verified; all openings positioned correctly.
+[ ] Door swing clearance ≥1000 mm confirmed for every opening.
+[ ] Room labels placed: Living Room, Dining, Kitchen, Common Bathroom, Attached Bathroom, Master Bedroom, Second Bedroom.
+[ ] Line weights applied: Walls 0.5 pt, Doors 0.7 pt, Windows 0.6 pt.
+[ ] Layers assigned per plan: A-WALL-EXT, A-WALL-INT, A-DOOR, A-WINDOW, A-FURNITURE, A-KITCHEN, A-SANITARY, A-DIM, A-TEXT, A-HATCH, A-SITE, A-LANDSCAPE, A-TITLE, A-REFERENCE.
+[ ] Title block complete: project name, east-facing road frontage, north arrow, plot size 15000×18000 mm, building footprint 12000×11000 mm, west setback 400 mm, units mm, scale 1:50, drawing number A-01, revision 1, date 2026-11-28.
+[ ] Plots generated at normal viewing and print sizes.
+[ ] Preliminary design flagged as conceptual residential draft pending professional review of local regulations, setbacks, structure, and services.

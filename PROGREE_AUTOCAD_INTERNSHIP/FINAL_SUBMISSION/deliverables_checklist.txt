@@ -1,0 +1,28 @@
+Deliverables Checklist – Progree AutoCAD Internship
+
+Task | Requirement                              | File Path                                          | Status
+--- | --------------------------------------- | ------------------------------------------------- | --------
+T01  | LinkedIn caption                        | TASK_01_LINKEDIN/LinkedIn_Caption.txt             | DONE
+     | Supporting graphic                      | TASK_01_LINKEDIN/Supporting_Graphic.png           | PLACEHOLDER
+     | Posting evidence                       | TASK_01_LINKEDIN/Posting_Evidence/evidence.txt    | DONE
+T02  | Source DWG                              | TASK_02_ARCHITECTURAL_PLAN/Source_DWG.dxf         | PLACEHOLDER
+     | Source DXF                              | TASK_02_ARCHITECTURAL_PLAN/Source_DXF.dxf         | PLACEHOLDER
+     | PDF sheets (A-01..A-04)                | TASK_02_ARCHITECTURAL_PLAN/PDF_Sheets/*.pdf       | DONE
+     | Room schedule                          | TASK_02_ARCHITECTURAL_PLAN/Schedules/Room_Schedule.csv | DONE
+     | Door/window schedule                   | .../Schedules/Door_Window_Schedule.csv            | DONE
+     | Layer legend                           | .../Schedules/Layer_Schedule.csv                  | DONE
+     | Technical report                       | TASK_02_ARCHITECTURAL_PLAN/Technical_Report.pdf  | DONE
+T03  | Source DWG                              | TASK_03_PIPING_MANIFOLD/Source_DWG.dxf            | PLACEHOLDER
+     | Source DXF                             | TASK_03_PIPING_MANIFOLD/Source_DXF.dxf           | PLACEHOLDER
+     | PDF sheets (assembly, views, BOM...)   | TASK_03_PIPING_MANIFOLD/PDF_Sheets/*.pdf          | DONE (partial)
+     | BOM                                    | TASK_03_PIPING_MANIFOLD/BOM/BOM.csv               | DONE
+     | Technical report                       | TASK_03_PIPING_MANIFOLD/Technical_Report.pdf     | DONE
+T04  | Source DWG                              | TASK_04_PARAMETRIC_ASSEMBLY/Source_DWG.dxf         | PLACEHOLDER
+     | Source DXF                             | TASK_04_PARAMETRIC_ASSEMBLY/Source_DXF.dxf        | PLACEHOLDER
+     | PDF sheets (views, exploded, BOM...)   | TASK_04_PARAMETRIC_ASSEMBLY/PDF_Sheets/*.pdf      | DONE (partial)
+     | Parameters                            | TASK_04_PARAMETRIC_ASSEMBLY/Parameters/Parameter_schedule.txt | DONE
+     | BOM                                    | TASK_04_PARAMETRIC_ASSEMBLY/BOM/BOM.csv           | DONE
+     | Test report (param changes)            | TASK_04_PARAMETRIC_ASSEMBLY/Test_Report.pdf       | DONE
+FINAL| Master Documentation (portfolio, checklist, README)| MASTER_DOCUMENTATION/... | PENDING (zip assembly)
+
+Overall: Most core deliverables completed; placeholder sources noted for manual creation.

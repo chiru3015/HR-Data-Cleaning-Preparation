@@ -1,0 +1,18 @@
+{
+  "baseUrl": "",
+  "title": "PolicyPro – Insurance Policy Management System",
+  "developer": "Sai Chiranjeevi",
+  "taskId": "WD-INS-003",
+  "studentCode": "DAS-INS-003",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "titleSeconds": 3.5,
+  "closingSeconds": 4.5,
+  "shortPauseMs": 1800,
+  "pauseMs": 4500,
+  "longPauseMs": 7000,
+  "captions": true,
+  "chromiumPath": "C:/Users/uppal/AppData/Local/ms-playwright/chromium-1248/chrome-win64/chrome.exe",
+  "patchrightPath": "C:/Users/uppal/.vscode/extensions/danielsanmedium.dscodegpt-3.24.87/standalone/node_modules/patchright"
+}

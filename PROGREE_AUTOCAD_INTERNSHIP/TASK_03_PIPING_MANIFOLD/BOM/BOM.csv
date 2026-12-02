@@ -1,0 +1,14 @@
+Item No.,Description,Nominal Size,Material,Quantity,Connection Type,Remarks
+1,Main Inlet Connection,Piping OD 150 mm,Stainless Steel,1,Flanged Joint,Inlet to main header
+2,Main Distribution Header,Piping OD 200 mm,Stainless Steel,1,Flanged Joint,Central distribution header
+3,Branch Pipe A,Piping ID 100 mm,Stainless Steel,2,Elbow,Branch to Living Room
+4,Branch Pipe B,Piping ID 100 mm,Stainless Steel,2,Elbow,Branch to Dining
+5,Reduce Pipe R,Piping OD 125 mm,Stainless Steel,1,Reducer,From Main Header
+6,Isolation Valve V1,Valve ISD 75 mm,Stainless Steel,1,Flanged Joint,Common Bathroom
+7,Control Valve CV1,Valve CT 50 mm,Stainless Steel,1,Flanged Joint,Drainage Control
+8,Equipment Port P1,Port Ø 80 mm,Stainless Steel,2,Flanged Joint,Hydraulic Cylinder Port
+9,Seal Guide G1,Gauge Seal,Plastic,1,Flange,Barrel Guide
+10,Mounting Feature MF1,Mounting Plate,Steel,2,Concentricity,Rod Gland Interface
+11,Fasteners F1,Nylon Washer,Plastic,4,Retaining,Piston Rod Connection
+12,End Cap Cap E1,End Cap Thickness 15 mm,Stainless Steel,1,Concentricity,Rear End Cap
+13,Front End Cap FC1,End Cap Thickness 20 mm,Stainless Steel,1,Concentricity,Front End Cap

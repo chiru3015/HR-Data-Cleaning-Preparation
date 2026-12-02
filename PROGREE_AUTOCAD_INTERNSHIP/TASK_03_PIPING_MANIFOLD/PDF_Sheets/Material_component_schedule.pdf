@@ -1,0 +1,25 @@
+=====================================================================
+MATERIAL COMPONENT SCHEDULE – PIPING MANIFOLD
+=====================================================================
+
+Material: Stainless Steel (for all piping), Plastic (gauge seals), Nylon (washers).
+Component Schedule:
+
+Item,Material,Specification,Quantity,Connection
+Main Inlet,Stainless Steel OD 150 mm,1,Flanged Joint
+Main Distribution,Stainless Steel OD 200 mm,1,Flanged Joint
+Branch Pipe A,Stainless Steel ID 100 mm,2,Elbow
+Branch Pipe B,Stainless Steel ID 100 mm,2,Elbow
+Reduce Pipe R,Stainless Steel OD 125 mm,1,Reducer
+Isolation Valve V1,Stainless Steel ISD 75 mm,1,Flanged Joint
+Control Valve CV1,Stainless Steel CT 50 mm,1,Flanged Joint
+Equipment Port P1,Stainless Steel Ø80 mm,2,Flanged Joint
+Seal Guide G1,Plastic gauge seal,1,Flange
+Mounting Feature MF1,Steel plate,2,Concentricity
+Fasteners F1,Nylon washers,Plastic,4,Retaining
+End Cap E1,Stainless Steel 15 mm,1,Concentricity
+Front End Cap FC1,Stainless Steel 20 mm,1,Concentricity
+
+=====================================================================
+END OF SCHEDULE
+=====================================================================

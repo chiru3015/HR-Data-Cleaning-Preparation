@@ -1,0 +1,69 @@
+=== VERIFICATION REPORT ===
+Base directory: C:/Users/uppal/OneDrive/Documents/Default Project/PROGREE_AUTOCAD_INTERNSHIP_FINAL
+
+1. FILE EXISTENCE CHECK
+All required files exist and are non-empty.
+
+2. DXF ENTITY AND LAYER CHECKS
+  TASK_02_ARCHITECTURAL_PLAN\Source_DXF\Original_Concept_Reference.dxf: layers=['0', 'SITE', 'WALL_EXT', 'WALL_INT', 'DOOR', 'WINDOW', 'FURNITURE', 'SANITARY', 'KITCHEN', 'DIMENSION', 'TEXT', 'HATCH', 'LANDSCAPE', 'TITLE', 'CENTERLINE', 'Defpoints'] entities=231 types={'LINE': 196, 'TEXT': 23, 'ARC': 6, 'CIRCLE': 6} 3D=False
+  TASK_02_ARCHITECTURAL_PLAN\Source_DXF\Progree_Premium_2BHK_Development.dxf: layers=['0', 'SITE', 'WALL_EXT', 'WALL_INT', 'DOOR', 'WINDOW', 'FURNITURE', 'SANITARY', 'KITCHEN', 'DIMENSION', 'TEXT', 'HATCH', 'LANDSCAPE', 'TITLE', 'CENTERLINE', 'Defpoints', 'A-DIM-NATIVE', 'A-NOTES', 'A-ROAD'] entities=234 types={'LINE': 196, 'TEXT': 24, 'ARC': 6, 'CIRCLE': 6, 'DIMENSION': 2} 3D=False
+  TASK_02_ARCHITECTURAL_PLAN\Source_DXF\Progree_Premium_2BHK_Development_Improved.dxf: layers=['0', 'A-SITE', 'A-WALL-EXT', 'A-WALL-INT', 'A-DOOR', 'A-WINDOW', 'A-FURNITURE', 'A-SANITARY', 'A-KITCHEN', 'A-DIM', 'A-TEXT', 'A-HATCH', 'A-LANDSCAPE', 'A-TITLE', 'A-REFERENCE', 'Defpoints', 'A-DIM-NATIVE', 'A-NOTES', 'A-ROAD'] entities=234 types={'LINE': 196, 'TEXT': 24, 'ARC': 6, 'CIRCLE': 6, 'DIMENSION': 2} 3D=False
+  TASK_03_PIPING_MANIFOLD\Source_DXF\Manifold_3D_Framework.dxf: layers=['0', 'Defpoints', 'P-PIPE', 'P-FITTING', 'P-VALVE', 'P-EQUIP', 'P-SUPPORT', 'P-ANNO', 'P-DIM'] entities=178 types={'LINE': 48, '3DFACE': 120, 'CIRCLE': 3, 'TEXT': 7} 3D=True
+  TASK_04_PARAMETRIC_ASSEMBLY\Source_DXF\Hydraulic_Cylinder_Baseline.dxf: layers=['0', 'Defpoints', 'CYL-BARREL', 'CYL-ROD', 'CYL-PISTON', 'CYL-ENDCAP', 'CYL-PORT', 'CYL-DIMS'] entities=33 types={'POLYLINE': 8, 'LINE': 24, 'TEXT': 1} 3D=False
+
+3. CSV READABILITY CHECKS
+  TASK_02_ARCHITECTURAL_PLAN\Schedules\Door_Window_Schedule.csv: 7 rows, 4 cols
+  TASK_02_ARCHITECTURAL_PLAN\Schedules\Layer_Schedule.csv: 12 rows, 3 cols
+  TASK_02_ARCHITECTURAL_PLAN\Schedules\Room_Schedule.csv: 9 rows, 3 cols
+  TASK_03_PIPING_MANIFOLD\BOM\BOM.csv: 7 rows, 6 cols
+  TASK_04_PARAMETRIC_ASSEMBLY\BOM\BOM.csv: 9 rows, 5 cols
+  TASK_04_PARAMETRIC_ASSEMBLY\Parameters\Parameter_Schedule.csv: 10 rows, 4 cols
+
+4. PDF VALIDITY CHECKS
+  MASTER_DOCUMENTATION\Internship_Portfolio.pdf: valid PDF, 2652 bytes
+  TASK_01_LINKEDIN\Task1_Posting_Guide.pdf: valid PDF, 2497 bytes
+  TASK_02_ARCHITECTURAL_PLAN\Technical_Report.pdf: valid PDF, 2804 bytes
+  TASK_02_ARCHITECTURAL_PLAN\PDF_Sheets\A-01_Concept_Plan_Review.pdf: valid PDF, 2839 bytes
+  TASK_02_ARCHITECTURAL_PLAN\PDF_Sheets\A-02_Dimensioned_Plan.pdf: valid PDF, 2055 bytes
+  TASK_02_ARCHITECTURAL_PLAN\PDF_Sheets\A-03_Door_Window_Schedule.pdf: valid PDF, 2010 bytes
+  TASK_02_ARCHITECTURAL_PLAN\PDF_Sheets\A-04_Technical_Sheet.pdf: valid PDF, 2057 bytes
+  TASK_03_PIPING_MANIFOLD\Technical_Report.pdf: valid PDF, 2690 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-01_Isometric_Concept.pdf: valid PDF, 2807 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-02_Top_Plan_View.pdf: valid PDF, 1964 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-03_Front_Elevation.pdf: valid PDF, 1895 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-04_Side_Elevation.pdf: valid PDF, 1840 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-05_Equipment_Connection_Details.pdf: valid PDF, 1983 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-06_Valve_Fitting_ID.pdf: valid PDF, 1879 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-07_Material_Component_Schedule.pdf: valid PDF, 2185 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-08_Pipe_Route_Flow_Direction.pdf: valid PDF, 2069 bytes
+  TASK_03_PIPING_MANIFOLD\PDF_Sheets\P-09_Sectional_View.pdf: valid PDF, 2050 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\Test_Report.pdf: valid PDF, 2690 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-01_Hydraulic_Cylinder_Assembly.pdf: valid PDF, 2328 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-02_Front_Side_Views.pdf: valid PDF, 1842 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-03_Sectional_View.pdf: valid PDF, 1815 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-04_Exploded_Assembly.pdf: valid PDF, 1830 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-05_Component_Details.pdf: valid PDF, 1809 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-06_Dimensioned_Manufacturing.pdf: valid PDF, 1847 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-07_Parameter_Formula_Schedule.pdf: valid PDF, 2130 bytes
+  TASK_04_PARAMETRIC_ASSEMBLY\PDF_Sheets\M-08_BOM.pdf: valid PDF, 2093 bytes
+
+5. PARAMETER FORMULA CHECK (Task 04)
+  Parameters loaded: ['Bore', 'Rod_Diameter', 'Stroke_Length', 'Wall_Thickness', 'Barrel_Outside_Dia', 'Piston_Thickness', 'Cap_Thickness', 'Barrel_Envelope_Length', 'Port_Diameter']
+  Barrel_Outside_Dia check: expected 96.0, actual 96.0 -> OK
+
+6. BOM CONSISTENCY CHECK (Task 03)
+  BOM rows: 6
+  Total quantity sum: 21
+
+7. ZIP INTEGRITY CHECK
+  ZIP valid: 47 entries
+
+8. PLACEHOLDER IDENTIFICATION
+  Placeholder files found: 0
+
+9. MISSING DRAWING SHEETS CHECK
+  TASK_02: 4 PDFs present (expected 4)
+  TASK_03: 9 PDFs present (expected 9)
+  TASK_04: 8 PDFs present (expected 8)
+
+=== END OF VERIFICATION REPORT ===

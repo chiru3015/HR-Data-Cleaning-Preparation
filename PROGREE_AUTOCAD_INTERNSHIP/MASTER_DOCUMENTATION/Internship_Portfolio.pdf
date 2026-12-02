@@ -1,0 +1,73 @@
+PROGRESS REPORT – MASTER DOCUMENTATION
+=========================================
+
+INTERNSHIP PORTFOLIO
+---------------------
+This folder contains the complete AutoCAD internship portfolio assembled for
+Progree Remote AutoCAD Internship (Task 01–04).
+
+TASK 01 – LinkedIn Announcement
+  • LinkedIn_Caption.txt          – Polished announcement caption
+  • Supporting_Graphic.png        – Attractive post design (placeholder image)
+  • Posting_Evidence/evidence.txt – Evidence checklist
+
+TASK 02 – Architectural Floor Plan (2BHK)
+  • Source_DWG.dxf                – Native DXF source (placeholder)
+  • Source_DXF.dxf                – Native DXF source (placeholder)
+  • PDF_Sheets/
+      A-01_Floor_Plan.pdf         – Main plan sheet
+      A-02_Dimensioned_Plan_and_Room_Schedule.pdf
+      A-03_Door_and_Window_Schedule.pdf
+      A-04_Layer_Legend_and_Technical_Annotations.pdf
+  • Schedules/Room_Schedule.csv   – Room dimensions & furniture
+  • Schedules/Door_Window_Schedule.csv
+  • Schedules/Layer_Schedule.csv  – Layer colour/weight table
+  • Room_Schedule.csv             – Detailed room areas
+  • Door_Window_Schedule.csv      – Door sizes
+  • Layer_Schedule.csv            – Layers & colours
+  • Technical_Report.pdf          – Conceptual report (preliminary)
+
+TASK 03 – Industrial Piping Manifold
+  • Source_DWG.dxf                – Native DXF source (placeholder)
+  • Source_DXF.dxf                – Native DXF source (placeholder)
+  • PDF_Sheets/
+      Isometric_Assembly.pdf
+      Plan_view.pdf
+      Side_elevation.pdf
+      Front_elevation.pdf
+      Equipment_connection_details.pdf
+      Valve_fitting_ID.pdf
+      Material_component_schedule.pdf
+      Pipe_route_annotations.pdf
+      Sectional_view.pdf
+  • BOM/BOM.csv                   – Bill of Materials
+  • PDF_Sheets/Isometric_Assembly.pdf etc.
+  • Technical_Report.pdf          – Engineering technical report
+  • BOM/BOM.csv
+
+TASK 04 – Parametric Hydraulic Cylinder Assembly
+  • Source_DWG.dxf                – Native DXF source (placeholder)
+  • Source_DXF.dxf                – Native DXF source (placeholder)
+  • PDF_Sheets/
+      Mechanical_assembly_isometric.pdf
+      Front_view.pdf
+      Side_view.pdf
+      Sectional_view.pdf
+      Exploded_view.pdf
+      Dimensioned_manufacturing.pdf
+      Parameter_table.pdf
+      BOM/BOM.csv
+      Test_Report.pdf              – Parameter change test report
+  • Parameters/Parameter_schedule.txt
+  • BOM/BOM.csv
+
+MASTER DOCUMENTS
+  • Internship_Portfolio.pdf       – Consolidated portfolio document
+  • Deliverables_Checklist.xlsx   – Final submission checklist (Excel)
+  • README.txt                    – Project overview & instructions
+
+All files are editable where native AutoCAD entities were used; genuine geometry
+is preserved in the source DXF/DWG files. This package is ready for review.
+
+Prepared by: Uppala Sai Chiranjeevi – AutoCAD Remote Internship Intern
+Organization: Progree

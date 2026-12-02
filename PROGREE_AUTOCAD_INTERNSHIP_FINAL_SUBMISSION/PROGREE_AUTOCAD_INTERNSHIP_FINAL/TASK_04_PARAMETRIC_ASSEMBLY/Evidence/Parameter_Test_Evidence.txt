@@ -1,0 +1,9 @@
+Test01_Bore_70: exit=0
+  stdout: Generated with {'bore': 70.0, 'rod_dia': 40.0, 'stroke': 250.0, 'wall': 8.0, 'piston_thk': 20.0, 'cap_thk': 25.0, 'port_dia': 12.0}
+  Generated: C:/Users/uppal/OneDrive/Documents/Default Project/PROGREE_AUTOCAD_INTERNSHIP_FINAL\TASK_04_PARAMETRIC_ASSEMBLY/Evidence\Test01_Bore_70.dxf (93994 bytes)
+Test02_Stroke_280: exit=0
+  stdout: Generated with {'bore': 80.0, 'rod_dia': 40.0, 'stroke': 280.0, 'wall': 8.0, 'piston_thk': 20.0, 'cap_thk': 25.0, 'port_dia': 12.0}
+  Generated: C:/Users/uppal/OneDrive/Documents/Default Project/PROGREE_AUTOCAD_INTERNSHIP_FINAL\TASK_04_PARAMETRIC_ASSEMBLY/Evidence\Test02_Stroke_280.dxf (93954 bytes)
+Test03_Rod_45: exit=0
+  stdout: Generated with {'bore': 80.0, 'rod_dia': 45.0, 'stroke': 250.0, 'wall': 8.0, 'piston_thk': 20.0, 'cap_thk': 25.0, 'port_dia': 12.0}
+  Generated: C:/Users/uppal/OneDrive/Documents/Default Project/PROGREE_AUTOCAD_INTERNSHIP_FINAL\TASK_04_PARAMETRIC_ASSEMBLY/Evidence\Test03_Rod_45.dxf (93938 bytes)

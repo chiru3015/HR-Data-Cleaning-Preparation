@@ -1,0 +1,117 @@
+{
+  "baseUrl": "https://policypro-rouge.vercel.app/",
+  "startedAt": "2026-11-28T09:19:37.556Z",
+  "steps": [
+    {
+      "name": "00-public-access",
+      "ok": true
+    },
+    {
+      "name": "01-sign-in",
+      "ok": true
+    },
+    {
+      "name": "02-dashboard",
+      "ok": true
+    },
+    {
+      "name": "03-policy-list",
+      "ok": true
+    },
+    {
+      "name": "04-search",
+      "ok": true
+    },
+    {
+      "name": "05-filters",
+      "ok": true
+    },
+    {
+      "name": "06-create-form",
+      "ok": true
+    },
+    {
+      "name": "07-create-submit",
+      "ok": true
+    },
+    {
+      "name": "08-detail",
+      "ok": true
+    },
+    {
+      "name": "09-endorsement",
+      "ok": true
+    },
+    {
+      "name": "10-renewals",
+      "ok": true
+    },
+    {
+      "name": "11-reminder",
+      "ok": true
+    },
+    {
+      "name": "12-renew",
+      "ok": true
+    },
+    {
+      "name": "13-cancellation",
+      "ok": true
+    },
+    {
+      "name": "14-premiums",
+      "ok": true
+    },
+    {
+      "name": "15-payment",
+      "ok": true
+    },
+    {
+      "name": "16-reports",
+      "ok": true
+    },
+    {
+      "name": "17-report-tabs",
+      "ok": true
+    },
+    {
+      "name": "18-csv-export",
+      "ok": true
+    },
+    {
+      "name": "19-dark-mode",
+      "ok": true
+    },
+    {
+      "name": "20-theme-back",
+      "ok": true
+    },
+    {
+      "name": "21-mobile-dashboard",
+      "ok": true
+    },
+    {
+      "name": "22-mobile-drawer",
+      "ok": true
+    },
+    {
+      "name": "23-mobile-policies",
+      "ok": true
+    },
+    {
+      "name": "24-mobile-form",
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "dashboardStats": [
+    "12",
+    "7",
+    "2",
+    "$10,660"
+  ],
+  "createdPolicyHash": "#/policy/pol_mx079j6w_59bu0x",
+  "createdPolicyNumber": "PP-2026-0013",
+  "csvDownload": "policypro-premium-report.csv",
+  "finishedAt": "2026-11-28T09:22:52.133Z"
+}

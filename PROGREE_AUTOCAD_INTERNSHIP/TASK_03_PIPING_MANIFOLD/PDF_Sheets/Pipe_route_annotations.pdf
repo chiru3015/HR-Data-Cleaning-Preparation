@@ -1,0 +1,20 @@
+=====================================================================
+PIPE ROUTE ANNOTATIONS – PIPING MANIFOLD
+=====================================================================
+
+Route Summary:
+  • Inlet (left) → Main Header (horizontal) → Distribution Branch (right).
+  • Tees at junction of branch A/B feeding common manifold.
+  • Reducer R splits flow toward equipment area.
+  • Valves V1/CV1 located downstream of reducer.
+  • Equipment port P1 delivers to hydraulic cylinder assembly.
+
+Annotations:
+  - Flow-direction arrows indicate primary flow L→R.
+  - Elbow radii 25 mm at branch points.
+  - Tee angles 90° for clean routing.
+  - Reductions sized per Manning equation for expected flow rate.
+
+=====================================================================
+END OF PAGE Pipe Route Annotations
+=====================================================================

@@ -1,0 +1,9 @@
+# Analyzer configuration for the DevProfile project.
+# The project uses the default Dart/Flutter checks only, with no extra lint
+# packages or third-party dependencies.
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+    - windows/**

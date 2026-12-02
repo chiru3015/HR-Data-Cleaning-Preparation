@@ -1,0 +1,1 @@
+Capture genuine AutoCAD screenshots after verification: (1) full plan in Model Space, (2) Layer Properties Manager, (3) dimension close-up, (4) A3 Plot Preview, (5) DWG saved and reopened.
