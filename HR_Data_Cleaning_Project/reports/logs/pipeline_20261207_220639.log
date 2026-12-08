@@ -1,0 +1,15 @@
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Loaded raw dataset: 1242 rows x 26 cols
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Step A: Handling missing values
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Missing values handled. Total missing before: 679, after: 234.
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Step B: Handling duplicate records
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Resolved 18 conflicting Employee_ID groups.
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Step C: Correcting data types
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Data types converted.
+2026-12-07 22:06:40 | INFO     | hr_data_cleaning | Step D: Standardizing categorical values
+2026-12-07 22:06:41 | INFO     | hr_data_cleaning | Step E: Handling invalid values
+2026-12-07 22:06:41 | INFO     | hr_data_cleaning | Invalid values handled.
+2026-12-07 22:06:41 | INFO     | hr_data_cleaning | Step F: Enforcing data integrity / column relationships
+2026-12-07 22:06:41 | INFO     | hr_data_cleaning | Cleaning complete: 1242 rows -> 1200 rows.
+2026-12-07 22:06:41 | INFO     | hr_data_cleaning | Saved cleaned dataset to C:\Users\uppal\OneDrive\Documents\Default Project\HR_Data_Cleaning_Project\data\processed\hr_cleaned_data.csv (1200 rows x 26 cols)
+2026-12-07 22:06:41 | INFO     | hr_data_cleaning | Saved cleaning audit trail to C:\Users\uppal\OneDrive\Documents\Default Project\HR_Data_Cleaning_Project\data\processed\hr_cleaning_audit.csv (54 entries)
+2026-12-07 22:06:42 | INFO     | hr_data_cleaning | Validation complete: 12 PASS, 0 FAIL.

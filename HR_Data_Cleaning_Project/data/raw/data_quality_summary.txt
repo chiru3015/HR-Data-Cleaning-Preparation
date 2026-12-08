@@ -1,0 +1,163 @@
+======================================================================
+INITIAL DATA QUALITY INSPECTION REPORT
+======================================================================
+Source: hr_raw_data.csv
+Number of rows: 1242
+Number of columns: 26
+
+----------------------------------------------------------------------
+COLUMN NAMES
+----------------------------------------------------------------------
+  - Employee_ID
+  - Employee_Name
+  - Gender
+  - Age
+  - Date_of_Birth
+  - Joining_Date
+  - Department
+  - Job_Title
+  - Employment_Status
+  - Work_Location
+  - Years_of_Experience
+  - Employment_Type
+  - Manager_ID
+  - Education_Level
+  - Previous_Experience
+  - Monthly_Salary
+  - Annual_Salary
+  - Salary_Currency
+  - Performance_Rating
+  - Attendance_Percentage
+  - Training_Hours
+  - Promotion_Count
+  - Last_Promotion_Date
+  - Employee_Satisfaction_Score
+  - Overtime_Hours
+  - Attrition_Status
+
+----------------------------------------------------------------------
+DATA TYPES
+----------------------------------------------------------------------
+  Employee_ID                  str
+  Employee_Name                str
+  Gender                       str
+  Age                          int64
+  Date_of_Birth                str
+  Joining_Date                 str
+  Department                   str
+  Job_Title                    str
+  Employment_Status            str
+  Work_Location                str
+  Years_of_Experience          int64
+  Employment_Type              str
+  Manager_ID                   str
+  Education_Level              str
+  Previous_Experience          str
+  Monthly_Salary               str
+  Annual_Salary                int64
+  Salary_Currency              str
+  Performance_Rating           float64
+  Attendance_Percentage        str
+  Training_Hours               float64
+  Promotion_Count              int64
+  Last_Promotion_Date          str
+  Employee_Satisfaction_Score  float64
+  Overtime_Hours               float64
+  Attrition_Status             str
+
+----------------------------------------------------------------------
+MISSING VALUES PER COLUMN
+----------------------------------------------------------------------
+  Employee_ID                  0
+  Employee_Name                0
+  Gender                       0
+  Age                          0
+  Date_of_Birth                0
+  Joining_Date                 0
+  Department                   33  <-- MISSING
+  Job_Title                    0
+  Employment_Status            2  <-- MISSING
+  Work_Location                2  <-- MISSING
+  Years_of_Experience          0
+  Employment_Type              0
+  Manager_ID                   353  <-- MISSING
+  Education_Level              2  <-- MISSING
+  Previous_Experience          0
+  Monthly_Salary               23  <-- MISSING
+  Annual_Salary                0
+  Salary_Currency              0
+  Performance_Rating           30  <-- MISSING
+  Attendance_Percentage        0
+  Training_Hours               0
+  Promotion_Count              0
+  Last_Promotion_Date          234  <-- MISSING
+  Employee_Satisfaction_Score  0
+  Overtime_Hours               0
+  Attrition_Status             0
+  TOTAL MISSING                679
+
+----------------------------------------------------------------------
+DUPLICATE RECORDS
+----------------------------------------------------------------------
+  Rows involved in duplicates (keep=False): 48
+  Duplicate rows beyond first occurrence: 24
+
+----------------------------------------------------------------------
+UNIQUE VALUES IN CATEGORICAL COLUMNS
+----------------------------------------------------------------------
+  Gender: 16 unique values
+    Other, female, prefer not to say, Male, Male , Female, Prefer not to say,  f, male, O, MALE, other, M, FEMALE, F, m 
+  Department: 44 unique values
+    Legal, OtherGender, Research & Development, Sales, Customer Support, FINANCE, Marketing, Operations, LEGAL, Information Technology, Human Resources, Finance,  Engineering , IT, Engineering,  Marketing ,  Human Resources ,  Information Technology ,  Finance , hr, CUSTOMER SUPPORT,  Research & Development ,  Legal , Executive, UnknownDept, Ops, marketing,  Sales , MARKETING, RESEARCH & DEVELOPMENT, INFORMATION TECHNOLOGY,  Operations , OPERATIONS,  Customer Support , NAN, ENGINEERING, HR , HUMAN RESOURCES, legal, SALES, information technology,  LEGAL , sales,  OPERATIONS 
+  Job_Title: 46 unique values
+    Contract Manager, Logistics Coordinator, Research Scientist, Sales Representative, Support Manager, Supply Chain Analyst, Brand Manager, DevOps Engineer, Legal Counsel, Software Engineer, Account Executive, Marketing Manager, Paralegal, Operations Manager, Sales Director, Financial Analyst, R&D Manager, Engineering Manager, Marketing Specialist, Mechanical Engineer, Finance Manager, System Administrator, Content Strategist, SEO Specialist, Payroll Specialist, Customer Support Representative, IT Support Specialist, Database Administrator, Help Desk Technician, Recruiter, Payroll Clerk, Compliance Officer, Product Developer, Sales Manager, Sales Associate, Electrical Engineer, Accountant, Quality Engineer, Lab Technician, Auditor, HR Coordinator, HR Manager, Operations Specialist, HR Specialist, Civil Engineer, Technical Support Specialist
+  Employment_Status: 9 unique values
+    Full-Time, Contract, Intern, Part-Time, OtherGender, Executive, Fulltime, TBD, UnknownDept
+  Work_Location: 5 unique values
+    On-Site, Remote, Hybrid, TBD, UnknownDept
+  Employment_Type: 3 unique values
+    Permanent, Fixed-Term, Temporary
+  Education_Level: 8 unique values
+    Doctorate, Bachelor's Degree, Associate Degree, Master's Degree, High School, Fulltime, UnknownDept, TBD
+  Salary_Currency: 4 unique values
+    INR, USD, EUR, GBP
+  Attrition_Status: 2 unique values
+    No, Yes
+  Previous_Experience: 2 unique values
+    Yes, No
+
+----------------------------------------------------------------------
+MIN / MAX NUMERIC VALUES
+----------------------------------------------------------------------
+  Age                          min=-5.0, max=200.0
+  Years_of_Experience          min=0.0, max=47.0
+  Monthly_Salary               min=-4861.0, max=41616.0
+  Annual_Salary                min=12276.0, max=499392.0
+  Performance_Rating           min=1.0, max=5.0
+  Attendance_Percentage        min=-45.0, max=145.0
+  Training_Hours               min=-38.3, max=119.7
+  Promotion_Count              min=0.0, max=4.0
+  Employee_Satisfaction_Score  min=1.0, max=10.0
+  Overtime_Hours               min=0.0, max=40.0
+
+----------------------------------------------------------------------
+STATISTICAL SUMMARY (DESCRIBE)
+----------------------------------------------------------------------
+statistic           AgeYears_of_ExperienceMonthly_Salary Annual_SalaryPerformance_RatingAttendance_PercentageTraining_HoursPromotion_CountEmployee_Satisfaction_ScoreOvertime_Hours
+count               1242.0        1242.0        1208.0        1242.0        1212.0        1229.0        1242.0        1242.0        1242.0        1242.0
+mean                 44.76         18.25      21239.65     263437.94          2.96         47.38         61.36          2.07           5.5         19.62
+std                   21.1         14.64      11974.69     139406.85          1.18         30.74         35.98           1.4          2.61         11.59
+min                   -5.0           0.0       -4861.0       12276.0           1.0         -45.0         -38.3           0.0           1.0           0.0
+25%                   30.0           3.0       10819.0      141342.0           1.9          21.8         31.85           1.0           3.3           9.2
+50%                   44.0          17.0       21364.0      264570.0           2.9          45.2         65.55           2.0          5.45          19.6
+75%                   58.0          32.0      31720.25      384708.0           4.0          72.4          92.9           3.0           7.8          29.9
+max                  200.0          47.0       41616.0      499392.0           5.0         145.0         119.7           4.0          10.0          40.0
+
+----------------------------------------------------------------------
+POTENTIAL INVALID RECORDS (HEURISTIC FLAGS)
+----------------------------------------------------------------------
+  [!] Age: 16 out-of-range age(s)
+  [!] Monthly_Salary: 9 negative value(s)
+  [!] Attendance_Percentage: 25 out-of-range attendance value(s)
+  [!] Training_Hours: 24 negative value(s)
+======================================================================

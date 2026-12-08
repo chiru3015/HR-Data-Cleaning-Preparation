@@ -1,0 +1,13 @@
+Validation_Check,Expected_Result,Actual_Result,Status,Remarks
+No duplicate Employee_ID values,0 duplicate Employee_ID values,0 duplicate Employee_ID value(s),PASS,Employee_ID is the primary key and must be unique.
+No unintended duplicate rows,0 duplicate rows,0 duplicate row(s),PASS,No unintended full-row duplicates should remain.
+No unresolved mandatory missing values,0 unresolved mandatory missing values,none,PASS,"Mandatory fields (Employee_ID, Employee_Name, Gender, Department, Monthly_Salary) must be populated."
+Correct data types,Date columns = datetime; salary/attendance/rating/experience = numeric,all types correct,PASS,Correct dtypes enable reliable arithmetic and date operations.
+Valid salary ranges,"Salary in [1000, 500000] (monthly) and positive annual",all salaries valid,PASS,Salary values must be positive and within a realistic range.
+Valid attendance percentages,"Attendance percentage in [0, 100]",all attendance values valid,PASS,Attendance is a percentage and must lie between 0 and 100 inclusive.
+Valid performance ratings,"Performance rating in [1, 5]",all ratings valid,PASS,Performance ratings follow a defined 1-5 scale.
+Valid dates,All date columns parseable (Last_Promotion_Date may be empty),all dates valid,PASS,Valid dates are required for employment-history logic.
+Consistent categorical values,All categorical values within defined domains,all categories consistent,PASS,Standardized categories ensure reliable grouping/aggregation.
+Correct salary calculations,Annual_Salary == Monthly_Salary * 12,salary calculation consistent,PASS,Annual salary is derived from monthly salary.
+Valid employee age ranges,"Age in [18, 70]",all ages valid,PASS,Employee age must fall within a reasonable working-age range.
+Logical relationships between employment attributes,DOB < joining; promotion >= joining; experience >= 0,all relationships logical,PASS,Employment attributes must be logically consistent with one another.

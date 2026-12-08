@@ -1,0 +1,9 @@
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Validation complete: 12 PASS, 0 FAIL.
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Saved validation report to data\output\HR_Validation_Report.csv
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Validation PASSED.
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Loaded cleaned data: 1200 rows x 26 cols
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Computed descriptive statistics for 1200 employees.
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Loaded raw dataset: 1242 rows x 26 cols
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Loaded C:\Users\uppal\OneDrive\Documents\Default Project\HR_Data_Cleaning_Project\data\raw\hr_raw_data.csv: 1242 rows x 26 cols
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Inspected hr_raw_data.csv: 1242 rows, 26 cols, missing=679, duplicate rows=48.
+2026-12-07 22:04:47 | INFO     | hr_data_cleaning | Saved initial data quality summary to C:\Users\uppal\OneDrive\Documents\Default Project\HR_Data_Cleaning_Project\data\raw\data_quality_summary.txt

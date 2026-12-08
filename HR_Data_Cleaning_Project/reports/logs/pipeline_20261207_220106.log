@@ -1,0 +1,80 @@
+2026-12-07 22:01:08 | INFO     | hr_data_cleaning | HR Data Cleaning & Preparation System - starting pipeline
+2026-12-07 22:01:08 | INFO     | hr_data_cleaning | 
+======================================================================
+2026-12-07 22:01:08 | INFO     | hr_data_cleaning | STEP: 1 - Generate the raw HR dataset
+2026-12-07 22:01:08 | INFO     | hr_data_cleaning | ======================================================================
+2026-12-07 22:01:08 | INFO     | hr_data_cleaning | Generated clean HR dataset with 1200 records and 26 columns.
+2026-12-07 22:01:08 | ERROR    | hr_data_cleaning | STEP 1 failed: Invalid value 'not_available' for dtype 'float64'
+Traceback (most recent call last):
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\frame.py", line 4913, in _set_value
+    self._mgr.column_setitem(icol, iindex, value, inplace_only=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 1539, in column_setitem
+    col_mgr.setitem_inplace(idx, value)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 2241, in setitem_inplace
+    value = np_can_hold_element(arr.dtype, value)
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\dtypes\cast.py", line 1792, in np_can_hold_element
+    raise LossySetitemError
+pandas.errors.LossySetitemError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\blocks.py", line 1115, in setitem
+    casted = np_can_hold_element(values.dtype, value)
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\dtypes\cast.py", line 1792, in np_can_hold_element
+    raise LossySetitemError
+pandas.errors.LossySetitemError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\uppal\OneDrive\Documents\Default Project\HR_Data_Cleaning_Project\main.py", line 54, in main
+    raw_df = generate_raw_dataset()
+  File "C:\Users\uppal\OneDrive\Documents\Default Project\HR_Data_Cleaning_Project\src\generate_data.py", line 366, in generate_raw_dataset
+    raw_df = inject_quality_issues(clean_df)
+  File "C:\Users\uppal\OneDrive\Documents\Default Project\HR_Data_Cleaning_Project\src\generate_data.py", line 257, in inject_quality_issues
+    df.at[idx, "Monthly_Salary"] = "not_available"
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 2592, in __setitem__
+    return super().__setitem__(key, value)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 2542, in __setitem__
+    self.obj._set_value(*key, value=value, takeable=self._takeable)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\frame.py", line 4924, in _set_value
+    self.loc[index, col] = value
+    ~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 938, in __setitem__
+    iloc._setitem_with_indexer(indexer, value, self.name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 1953, in _setitem_with_indexer
+    self._setitem_with_indexer_split_path(indexer, value, name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 2044, in _setitem_with_indexer_split_path
+    self._setitem_single_column(loc, value, pi)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\indexing.py", line 2181, in _setitem_single_column
+    self.obj._mgr.column_setitem(loc, plane_indexer, value)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 1541, in column_setitem
+    new_mgr = col_mgr.setitem((idx,), value)
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 620, in setitem
+    return self.apply("setitem", indexer=indexer, value=value)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\managers.py", line 445, in apply
+    applied = getattr(b, f)(**kwargs)
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\blocks.py", line 1118, in setitem
+    nb = self.coerce_to_target_dtype(value, raise_on_upcast=True)
+  File "C:\Users\uppal\AppData\Roaming\Python\Python314\site-packages\pandas\core\internals\blocks.py", line 468, in coerce_to_target_dtype
+    raise TypeError(f"Invalid value '{other}' for dtype '{self.values.dtype}'")
+TypeError: Invalid value 'not_available' for dtype 'float64'
+2026-12-07 22:01:09 | INFO     | hr_data_cleaning | 
+======================================================================
+2026-12-07 22:01:09 | INFO     | hr_data_cleaning | EXECUTION SUMMARY
+2026-12-07 22:01:09 | INFO     | hr_data_cleaning | ======================================================================
+2026-12-07 22:01:09 | INFO     | hr_data_cleaning |   STEP 1 - Generate raw dataset          [FAILED] Invalid value 'not_available' for dtype 'float64'
+2026-12-07 22:01:09 | INFO     | hr_data_cleaning | ----------------------------------------------------------------------
+2026-12-07 22:01:09 | INFO     | hr_data_cleaning | Overall: FAILURE
+2026-12-07 22:01:09 | INFO     | hr_data_cleaning | ======================================================================
